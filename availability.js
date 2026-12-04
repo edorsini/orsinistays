@@ -21,7 +21,7 @@ window.ORSINI_AVAILABILITY = {
       "unavailable": [
         {
           "start": "2026-11-27",
-          "end": "2026-12-04"
+          "end": "2026-12-06"
         },
         {
           "start": "2026-12-09",
