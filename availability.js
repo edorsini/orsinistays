@@ -16,15 +16,15 @@ window.ORSINI_AVAILABILITY = {
           "end": "2027-01-18"
         },
         {
-          "start": "2027-12-09",
-          "end": "2027-12-10"
+          "start": "2027-12-10",
+          "end": "2027-12-11"
         }
       ]
     },
     "happy-place": {
       "unavailable": [
         {
-          "start": "2026-12-07",
+          "start": "2026-12-08",
           "end": "2026-12-13"
         },
         {
@@ -36,8 +36,8 @@ window.ORSINI_AVAILABILITY = {
           "end": "2027-01-18"
         },
         {
-          "start": "2027-12-09",
-          "end": "2027-12-10"
+          "start": "2027-12-10",
+          "end": "2027-12-11"
         }
       ]
     }
