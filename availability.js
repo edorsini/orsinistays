@@ -5,7 +5,7 @@ window.ORSINI_AVAILABILITY = {
       "unavailable": [
         {
           "start": "2026-12-01",
-          "end": "2026-12-17"
+          "end": "2026-12-22"
         },
         {
           "start": "2026-12-29",
@@ -16,7 +16,7 @@ window.ORSINI_AVAILABILITY = {
           "end": "2027-01-18"
         },
         {
-          "start": "2027-12-10",
+          "start": "2027-12-11",
           "end": "2027-12-12"
         }
       ]
@@ -40,7 +40,7 @@ window.ORSINI_AVAILABILITY = {
           "end": "2027-01-18"
         },
         {
-          "start": "2027-12-10",
+          "start": "2027-12-11",
           "end": "2027-12-12"
         }
       ]
