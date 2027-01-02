@@ -4,7 +4,7 @@ window.ORSINI_AVAILABILITY = {
     "dreamcatcher": {
       "unavailable": [
         {
-          "start": "2026-12-29",
+          "start": "2026-12-31",
           "end": "2027-01-03"
         },
         {
@@ -12,8 +12,8 @@ window.ORSINI_AVAILABILITY = {
           "end": "2027-01-20"
         },
         {
-          "start": "2028-01-01",
-          "end": "2028-01-02"
+          "start": "2028-01-02",
+          "end": "2028-01-03"
         }
       ]
     },
@@ -28,8 +28,8 @@ window.ORSINI_AVAILABILITY = {
           "end": "2027-01-18"
         },
         {
-          "start": "2028-01-01",
-          "end": "2028-01-02"
+          "start": "2028-01-02",
+          "end": "2028-01-03"
         }
       ]
     }
